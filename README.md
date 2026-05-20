@@ -61,12 +61,12 @@ graph TD
         RecommendRoute -->|no API key| MockAI
     end
 
-    AuthCtx <-->|signUp / signIn / signOut| AuthService
-    CartCtx -->|placeOrder (logged in)| OrdersTable
+    AuthCtx <-->|auth| AuthService
+    CartCtx -->|write order| OrdersTable
     CartCtx -->|fetch on login| OrdersTable
-    ChatScreen -->|POST message + cart state| ChatRoute
-    CartSheet -->|POST cart items| RecommendRoute
-    MenuScreen -->|GET| MenuRoute
+    ChatScreen -->|POST chat| ChatRoute
+    CartSheet -->|POST cart| RecommendRoute
+    MenuScreen -->|GET menu| MenuRoute
 ```
 
 ---
