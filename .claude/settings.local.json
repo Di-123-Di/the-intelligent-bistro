@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(node src/server.js)",
+      "Bash(curl -s http://localhost:3001/health)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -X POST http://localhost:3001/api/chat -H 'Content-Type: application/json' -d '{\"message\": \"Add two wagyu burgers and a sparkling water\", \"cartItems\": []}')",
+      "Bash(npx expo *)",
+      "Bash(curl -s http://localhost:3001/api/menu)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(f'Menu loaded: {d[\\\\\"total\\\\\"]} items, categories: {d[\\\\\"categories\\\\\"]}'\\)\")",
+      "Bash(chmod +x \"/Users/di/The Intelligent Bistro/start.sh\")",
+      "Bash(pkill -f \"node src/server.js\")",
+      "Bash(curl -s -X POST http://localhost:3001/api/chat -H 'Content-Type: application/json' -d '{\"message\": \"Add two spicy chicken sandwiches and a large water\", \"cartItems\": []}')",
+      "Bash(node -e ' *)",
+      "Bash(watchman --version)",
+      "Bash(brew --version)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\('expo version:', d['version']\\)\")",
+      "Bash(watchman watch-del *)",
+      "Bash(watchman watch-project *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(f'Total: {d[\\\\\"total\\\\\"]} items, Categories: {d[\\\\\"categories\\\\\"]}'\\)\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=300&h=300&fit=crop&crop=center\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); print\\('total:', d['total'], 'categories:', d['categories']\\)\")",
+      "WebFetch(domain:images.unsplash.com)",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "WebFetch(domain:unsplash.com)"
+    ]
+  }
+}
